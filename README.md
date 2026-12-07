@@ -3,7 +3,7 @@ Python script for prepare and export tomotherapy plan from RayStation TPS to Sun
 
 Tested on:
 - RayStation 2025 SP1
-- SunCheck 5.0.2
+- SunCheck 5.2.0
 - Python 3.11.6
 
 Prerequisites:
